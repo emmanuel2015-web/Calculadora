@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>Calculadora</title>
+<link type="text/css" href="style.css" rel="stylesheet">
+</head>
+<body onload="init();">
+    <table class="calculadora has-background-current">
+        <tr>
+            <td colspan="4"><span id="resultado">0</span></td>
+        </tr>
+        <tr>
+            <td><button id="siete" class="button is-primary is-dark">7</button></td>
+            <td><button id="ocho" class="button is-primary is-dark">8</button></td>
+            <td><button id="nueve" class="button is-primary is-dark">9</button></td>
+            <td><button id="division" class="button is-danger is-dark">/</button></td>
+        </tr>
+        <tr>
+            <td><button id="cuatro" class="button is-primary is-dark">4</button></td>
+            <td><button id="cinco" class="button is-primary is-dark">5</button></td>
+            <td><button id="seis" class="button is-primary is-dark">6</button></td>
+            <td><button id="multiplicacion" class="button is-danger is-dark">*</button></td>
+        </tr>
+        <tr>
+            <td><button id="uno" class="button is-primary is-dark">1</button></td>
+            <td><button id="dos" class="button is-primary is-dark">2</button></td>
+            <td><button id="tres" class="button is-primary is-dark">3</button></td>
+            <td><button id="resta" class="button is-danger is-dark">-</button></td>
+        </tr>
+        <tr>
+            <td><button id="igual" class="button is-danger is-dark">=</button></td>
+            <td><button id="reset" class="button is-danger is-dark">C</button></td>
+            <td><button id="cero" class="button is-primary is-dark">0</button></td>
+            <td><button id="suma" class="button is-danger is-dark">+</button></td>
+        </tr>
+        <tr>
+            <td><button id="raiz" class="btn-complejo">√</button></td>
+            <td><button id="potencia" class="btn-complejo">x²</button></td>
+            <td colspan="2"><button id="porcentaje" class="btn-complejo" style="width:162px;">%</button></td>
+        </tr>
+    </table>
+<script src="js.js"></script>
+</body>
+</html>
